@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome - Jai Ramdev Timber & Plywood</title>
+    <meta name="description"
+        content="Welcome to Jai Ramdev Timber & Plywood. Your trusted partner for high-quality timber, plywood, and hardware solutions.">
+
+    <!-- CSS Links -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <style>
+        .welcome-hero {
+            padding: 120px 0 60px;
+            background: var(--white);
+        }
+
+        .welcome-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .welcome-image img {
+            width: 100%;
+            border-radius: 20px;
+            box-shadow: var(--shadow-hard);
+            border: 5px solid var(--white);
+        }
+
+        .welcome-text h1 {
+            font-size: 2.5rem;
+            color: var(--text-main);
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+
+        .welcome-text p {
+            font-size: 1.1rem;
+            color: var(--text-light);
+            margin-bottom: 20px;
+            line-height: 1.6;
+        }
+
+        .highlight-box {
+            background: #f8f9fa;
+            padding: 30px;
+            border-radius: 15px;
+            border-left: 5px solid var(--primary-green);
+            margin: 30px 0;
+        }
+
+        .highlight-box h3 {
+            color: var(--wood-dark);
+            margin-bottom: 10px;
+        }
+
+        @media (max-width: 768px) {
+            .welcome-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .welcome-text h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="assets/images/logo.png" alt="Jai Ramdev Timber & Plywood" style="height: 60px; width: auto;">
+            </a>
+            <div class="mobile-menu-btn" onclick="toggleMenu()">
+                <i class="fas fa-bars"></i>
+            </div>
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="index.html#about">About Us</a>
+                <a href="index.html#products">Products</a>
+                <a href="index.html#gallery">Gallery</a>
+                <a href="index.html#contact">Contact</a>
+                <a href="tel:+919899524217" class="btn btn-primary">Call Now</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Welcome Section -->
+    <section class="welcome-hero">
+        <div class="container">
+            <div class="welcome-grid">
+                <div class="welcome-text" data-aos="fade-right">
+                    <h1>Welcome to JAI RAMDEV TIMBER & PLYWOOD</h1>
+                    <p class="lead">Your one-stop destination for high-quality plywood and hardware solutions.</p>
+
+                    <p>Discover the best in plywood and hardware at <strong>JAI RAMDEV TIMBER & PLYWOOD</strong>, your
+                        trusted partner for all construction and DIY needs. Explore our extensive range of plywood and
+                        hardware products designed to meet your every building requirement.</p>
+
+                    <div class="highlight-box">
+                        <h3>Our Promise</h3>
+                        <p>We offer exceptional service, ensuring customer satisfaction and loyalty. Our wide range of
+                            products ensures you find everything under one roof.</p>
+                    </div>
+                </div>
+                <div class="welcome-image" data-aos="fade-left">
+                    <img src="assets/images/media__1770547056165.jpg" alt="Owner - Just Ramdev Timber">
+                </div>
+            </div>
+
+            <!-- Features Grid -->
+            <div class="features-grid" style="margin-top: 60px;">
+                <div class="feature-item" data-aos="fade-up">
+                    <div class="feature-icon-box">
+                        <i class="fas fa-layer-group"></i>
+                    </div>
+                    <h3>Plywood Collection</h3>
+                    <p>Our plywood collection offers durability, sustainability, and style, perfect for furniture,
+                        construction, and more.</p>
+                </div>
+                <div class="feature-item" data-aos="fade-up" data-aos-delay="100">
+                    <div class="feature-icon-box">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3>Hardware Selection</h3>
+                    <p>Our hardware selection includes top-quality fittings, fasteners, and tools, ensuring your
+                        projects are strong, secure, and long-lasting.</p>
+                </div>
+            </div>
+
+            <!-- Visit Us CTA -->
+            <div style="text-align: center; margin-top: 80px;" data-aos="fade-up">
+                <h2>Visit Us Today!</h2>
+                <p>Explore our showroom and experience quality firsthand.</p>
+                <br>
+                <div
+                    style="background: #e8f5e9; padding: 20px; border-radius: 10px; display: inline-block; text-align: left;">
+                    <p><i class="fas fa-map-marker-alt" style="color: var(--primary-green);"></i>
+                        <strong>Address:</strong> 719-720 GF, NYAYKHAND-2, OPP: DOMINO'S PIZZA (Aditya Mall), KALA
+                        PATTHAR ROAD, INDIRAPURAM, GHAZIABAD
+                    </p>
+                    <p><i class="fas fa-phone-alt" style="color: var(--primary-green);"></i> <strong>Phone:</strong> +91
+                        98995 24217</p>
+                </div>
+                <br><br>
+                <div style="text-align: center;">
+                    <a href="index.html" class="btn btn-primary">Back to Home</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2024 Jai Ramdev Timber & Plywood. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            once: true,
+            duration: 800,
+        });
+        function toggleMenu() {
+            const navLinks = document.querySelector('.nav-links');
+            navLinks.classList.toggle('active');
+        }
+    </script>
+</body>
+
+</html>

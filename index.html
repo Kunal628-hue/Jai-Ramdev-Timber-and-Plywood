@@ -143,13 +143,21 @@
                 </div>
                 <div class="about-text" data-aos="fade-left">
                     <h3>Welcome to Jai Ramdev Timber & Plywood</h3>
-                    <p>We are a leading supplier of high-quality timber, plywood, laminates, and hardware fittings. With
-                        over two decades of experience, we have built a reputation for trust, transparency, and genuine
-                        pricing.</p>
+                    <p>🙏🙏 Welcome to JAI RAMDEV TIMBER & PLYWOOD, your one-stop destination for high-quality plywood
+                        and
+                        hardware solutions. Discover the best in plywood and hardware at Jai Ramdev Timber & Plywood,
+                        your trusted partner for all construction and DIY needs.</p>
+                    <div style="margin-top: 15px;">
+                        <a href="welcome.html" class="btn btn-outline"
+                            style="padding: 8px 20px; font-size: 0.9rem;">Read
+                            Owner's Message <i class="fas fa-arrow-right"></i></a>
+                    </div>
                     <br>
-                    <p>Whether you are a contractor, interior designer, or building your dream home, we provide the best
-                        materials to ensure durability and aesthetic appeal. Our wide range of products ensures you find
-                        everything under one roof.</p>
+                    <p>Explore our extensive range of plywood and hardware products designed to meet your every building
+                        requirement. Our plywood collection offers durability, sustainability, and style, perfect for
+                        furniture, construction, and more.</p>
+                    <p style="margin-top: 10px; font-weight: 600; color: var(--primary-green);">Visit us today! Explore
+                        our showroom!</p>
                     <br>
                     <ul style="list-style: none; padding-left: 0; display: grid; gap: 10px;">
                         <li style="display: flex; align-items: center; gap: 10px;"><i class="fas fa-check-circle"
@@ -330,7 +338,7 @@
                 <div class="gallery-item" data-aos="zoom-in" data-aos-delay="200"><img
                         src="assets/images/product_plywood.png" alt="Plywood Stock"></div>
                 <div class="gallery-item" data-aos="zoom-in" data-aos-delay="250"><img
-                        src="assets/images/Screenshot 2026-02-08 at 3.55.09 PM.png" alt="Handles"></div>
+                        src="assets/images/adhesive_fevicol.png" alt="Handles"></div>
             </div>
         </div>
     </section>
@@ -372,8 +380,8 @@
                         <i class="far fa-clock"></i>
                         <div>
                             <h4>Opening Hours</h4>
-                            <p>Monday - Saturday: 9:00 AM - 8:00 PM</p>
-                            <p>Sunday: Closed</p>
+                            <p>Wednesday - Monday: 9:30 AM - 8:00 PM</p>
+                            <p>Tuesday: Closed</p>
                         </div>
                     </div>
                     <div class="contact-info-item">
@@ -531,6 +539,7 @@
                     <h4>Quick Links</h4>
                     <ul>
                         <li><a href="#home">Home</a></li>
+                        <li><a href="welcome.html">Welcome Message</a></li>
                         <li><a href="#about">About Us</a></li>
                         <li><a href="#products">Products</a></li>
                         <li><a href="#gallery">Gallery</a></li>
@@ -586,6 +595,9 @@
 
     <!-- Scripts -->
 
+    <!-- QRCode Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
     <!-- AOS Animate On Scroll -->
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
 
@@ -629,7 +641,7 @@
         setTimeout(() => {
             if (document.getElementById("qrcode")) {
                 new QRCode(document.getElementById("qrcode"), {
-                    text: "https://jai-ramdev-timber.com",
+                    text: "https://jai-ramdev-timber-and-plywood.vercel.app/",
                     width: 150,
                     height: 150,
                     colorDark: "#2E7D32",
@@ -654,7 +666,7 @@
                 navigator.share({
                     title: 'Jai Ramdev Timber & Plywood',
                     text: 'Check out Jai Ramdev Timber for premium plywood and hardware.',
-                    url: 'https://jai-ramdev-timber.com',
+                    url: 'https://jai-ramdev-timber-and-plywood.vercel.app/',
                 })
                     .then(() => console.log('Successful share'))
                     .catch((error) => console.log('Error sharing', error));
@@ -667,7 +679,7 @@
         function shareToWhatsApp() {
             var number = document.getElementById("waNumber").value;
             if (number) {
-                var url = "https://wa.me/91" + number + "?text=Check out this profile: https://jai-ramdev-timber.com";
+                var url = "https://wa.me/91" + number + "?text=Check out this profile: https://jai-ramdev-timber-and-plywood.vercel.app/";
                 window.open(url, '_blank');
             } else {
                 alert("Please enter a valid mobile number");
@@ -683,7 +695,7 @@ FN:Jai Ramdev Timber & Plywood
 ORG:Jai Ramdev Timber & Plywood
 TEL;TYPE=WORK,VOICE:+919899524217
 EMAIL:mahen7jrdtp@gmail.com
-URL:https://jai-ramdev-timber.com
+URL:https://jai-ramdev-timber-and-plywood.vercel.app/
 ADR;TYPE=WORK:;;719-720, GF, NYAY KHAND -II;INDIRAPURAM;GZB;;India
 item1.URL:https://wa.me/919899524217
 item1.X-ABLabel:WhatsApp

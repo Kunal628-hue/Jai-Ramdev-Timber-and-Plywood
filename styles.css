@@ -1051,6 +1051,11 @@ footer {
     margin: 0 auto 15px;
     box-shadow: none;
     border: 1px solid #eee;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #fff;
+    padding: 5px;
 }
 
 .card-footer p {
