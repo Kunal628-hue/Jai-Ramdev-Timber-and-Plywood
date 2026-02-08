@@ -1236,3 +1236,54 @@ footer {
     color: #ffc107;
     /* Star Yellow */
 }
+
+/* Brands Section */
+.brands {
+    padding: 60px 0;
+    background: #f8f9fa;
+}
+
+.brands-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    padding: 20px 0;
+}
+
+.brand-item {
+    background: #fff;
+    padding: 30px 50px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-width: 200px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid #eee;
+}
+
+.brand-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    border-color: var(--primary-green);
+}
+
+.brand-item h3 {
+    margin: 0;
+    color: #333;
+    font-size: 1.5rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.brand-item span {
+    font-size: 0.85rem;
+    color: #777;
+    margin-top: 5px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
